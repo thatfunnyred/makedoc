@@ -58,10 +58,10 @@ int main()
         exit(0);
     }
     
-    std::cout << "default (no specification): 0" << std::endl;
-    std::cout << "website: 1" << std::endl;
-    std::cout << "game: 2" << std::endl;
-    std::cout << "cli: 3" << std::endl;
+    std::cout << "default:  0" << std::endl;
+    std::cout << "website:  1" << std::endl;
+    std::cout << "game:     2" << std::endl;
+    std::cout << "cli:      3" << std::endl;
     std::cout << "hardware: 4" << std::endl;
     std::cout << "Select the type of project from above (default = 0): ";
 

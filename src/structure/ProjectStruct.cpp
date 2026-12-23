@@ -37,14 +37,19 @@ std::string ProjectStruct::GenerateStruct(int projectType, std::string projectNa
                 projectStruct += DirectoryStruct::GenerateDirectory(directory_path);
                 break;
             case GameInfo:
+                projectStruct += GameInfoStruct::GenerateGameInfo();
                 break;
             case Usage:
+                projectStruct += UsageStruct::GenerateUsage();
                 break;
             case Installation:
+                projectStruct += InstallationStruct::GenerateInstallation();
                 break;
             case Instruction:
+                projectStruct += InstructionStruct::GenerateInstruction();
                 break;
             case Examples:
+                projectStruct += ExampleStruct::GenerateExample();
                 break;
             case Workflow:
                 projectStruct += WorkflowStruct::GenerateWorkflow();

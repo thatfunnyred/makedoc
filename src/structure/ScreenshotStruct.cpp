@@ -12,7 +12,7 @@ std::string ScreenshotStruct::GenerateScreenshot()
 
     for(int i = 0; i < 4; i++)
     {
-        screenshotStruct += "<img src=\"https://placehold.co/600x400\"/> \n";   
+        screenshotStruct += "<img src=\"https://placehold.co/600x400\" style=\"width: 48%\" /> \n";   
     }
 
     screenshotStruct += "<div>\n \n";

@@ -4,7 +4,7 @@
 
 std::string DirectoryStruct::GenerateDirectory(std::filesystem::path directory_path)
 {
-    std::string dirStruct = "## DIRECTORY STRUCTURE \n The structure of the project through all important points. \n ``` \n";
+    std::string dirStruct = "## DIRECTORY STRUCTURE \nThe structure of the project through all important points. \n``` \n";
     
     std::vector<std::string> dirTree = DirectoryStruct::GenerateDirectoryTree(directory_path, "", true, true);
     for(int i = 0; i < dirTree.size(); i++)
@@ -12,7 +12,7 @@ std::string DirectoryStruct::GenerateDirectory(std::filesystem::path directory_p
         dirStruct += dirTree[i] + "\n";
     }
 
-    dirStruct += "\n ``` \n \n";
+    dirStruct += "\n``` \n \n";
 
     return dirStruct;
 }
