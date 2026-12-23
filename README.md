@@ -1,22 +1,18 @@
-<h1 style="font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px" align="center">MAKEDOC</h1> 
+<h1 style="font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px" align="center">makedoc</h1> 
  
 <div align="center">
     <i style="color: #000000aa; margin-bottom: 24px">Your Project Tagline Goes Here</i>
     <p>
- 
-        ![Version](https://img.shields.io/badge/version-0.0.1-blue?style=flat-square)
-        ![License](https://img.shields.io/badge/license-LICENSE-green?style=flat-square)
-        ![Build](https://img.shields.io/badge/build-passing-brightgreen?style=flat-square)
-        ![Downloads](https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square)
- 
+        <a href="YOUR_VERSION_URL"><img src="https://img.shields.io/badge/version-0.0.1-blue?style=flat-square" alt="Version"></a>
+        <a href="YOUR_LICENSE_URL"><img src="https://img.shields.io/badge/license-LICENSE-green?style=flat-square" alt="License"></a>
+        <a href="YOUR_BUILD_URL"><img src="https://img.shields.io/badge/build-passing-brightgreen?style=flat-square" alt="Build Status"></a>
+        <a href="YOUR_DOWNLOADS_URL"><img src="https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square" alt="Downloads"></a>
     </p>
     <p style="margin-top: -12px">
- 
         [Documentation](https://google.com) · [Live Demo](https://google.com) · [Report Bug](https://google.com)
- 
     </p>
-</div> 
- 
+</div>
+
 ## About 
 > This is a `short description` or a `tagline`, about to the **project** you are making. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
  
@@ -24,22 +20,24 @@ This is a rather exaplanative description for your project. Lorem ipsum dolor si
  
 ## Screenshot 
 _Display a few screenshot of you **working project**._ 
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
 <img src="https://placehold.co/600x400"/> 
 <img src="https://placehold.co/600x400"/> 
 <img src="https://placehold.co/600x400"/> 
 <img src="https://placehold.co/600x400"/> 
+<div>
  
 ## Features 
 - _**Feature list 1**_ 
-- add sub features 1 
-- add sub features 2 
-- add sub features 3 
-- add sub features 4 
+  - add sub features 1 
+  - add sub features 2 
+  - add sub features 3 
+  - add sub features 4 
  
 - _**Feature list 2**_ 
-- add sub features 1 
-- add sub features 2 
-- add sub features 3 
+  - add sub features 1 
+  - add sub features 2 
+  - add sub features 3 
  
 - feature 3 
 - feature 4 

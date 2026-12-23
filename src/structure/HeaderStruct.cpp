@@ -6,9 +6,9 @@ std::string HeaderStruct::GenerateHeader(std::string dirName)
 {
     std::string headerStruct;
 
-    headerStruct += "<h1 style=\"font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px\" align=\"center\">MAKEDOC</h1> \n \n";
+    headerStruct += "<h1 style=\"font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px\" align=\"center\">" + dirName + "</h1> \n \n";
 
-    headerStruct += "<div align=\"center\">\n    <i style=\"color: #000000aa; margin-bottom: 24px\">Your Project Tagline Goes Here</i>\n    <p>\n \n        ![Version](https://img.shields.io/badge/version-0.0.1-blue?style=flat-square)\n        ![License](https://img.shields.io/badge/license-LICENSE-green?style=flat-square)\n        ![Build](https://img.shields.io/badge/build-passing-brightgreen?style=flat-square)\n        ![Downloads](https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square)\n \n    </p>\n    <p style=\"margin-top: -12px\">\n \n        [Documentation](https://google.com) · [Live Demo](https://google.com) · [Report Bug](https://google.com)\n \n    </p>\n</div> \n \n";
+    headerStruct += "<div align=\"center\">\n    <i style=\"color: #000000aa; margin-bottom: 24px\">Your Project Tagline Goes Here</i>\n    <p>\n        <a href=\"YOUR_VERSION_URL\"><img src=\"https://img.shields.io/badge/version-0.0.1-blue?style=flat-square\" alt=\"Version\"></a>\n        <a href=\"YOUR_LICENSE_URL\"><img src=\"https://img.shields.io/badge/license-LICENSE-green?style=flat-square\" alt=\"License\"></a>\n        <a href=\"YOUR_BUILD_URL\"><img src=\"https://img.shields.io/badge/build-passing-brightgreen?style=flat-square\" alt=\"Build Status\"></a>\n        <a href=\"YOUR_DOWNLOADS_URL\"><img src=\"https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square\" alt=\"Downloads\"></a>\n    </p>\n    <p style=\"margin-top: -12px\">\n        [Documentation](https://google.com) · [Live Demo](https://google.com) · [Report Bug](https://google.com)\n    </p>\n</div>\n\n";
 
     headerStruct += "## About \n";
 
