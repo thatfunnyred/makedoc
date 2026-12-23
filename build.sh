@@ -6,6 +6,7 @@ g++ -std=c++17 -static -static-libgcc -static-libstdc++ \
     -Iinclude \
     src/main.cpp \
     src/structure/DirectoryStruct.cpp \
+    src/structure/HeaderStruct.cpp \
     -o test/makedoc.exe
 
 if [ $? -eq 0 ]; then

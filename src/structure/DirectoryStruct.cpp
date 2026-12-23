@@ -4,7 +4,7 @@
 
 std::string DirectoryStruct::GenerateStruct(std::filesystem::path directory_path)
 {
-    std::string dirStruct;
+    std::string dirStruct = "## DIRECTORY STRUCTURE \n The structure of the project through all important points. \n ``` \n";
 
     if(!std::filesystem::exists(directory_path))    
     {
@@ -12,12 +12,13 @@ std::string DirectoryStruct::GenerateStruct(std::filesystem::path directory_path
         exit(0);
     }
     
-    std::filesystem::path actual_path = std::filesystem::weakly_canonical(directory_path);
-    std::vector<std::string> dirTree = GenerateStructTree(actual_path, "", true, true);
+    std::vector<std::string> dirTree = DirectoryStruct::GenerateStructTree(directory_path, "", true, true);
     for(int i = 0; i < dirTree.size(); i++)
     {
         dirStruct += dirTree[i] + "\n";
     }
+
+    dirStruct += "\n ``` \n \n";
 
     return dirStruct;
 }
@@ -56,7 +57,7 @@ std::vector<std::string> DirectoryStruct::GenerateStructTree(std::filesystem::pa
 
     for(int i = 0; i < entries.size(); i++)
     {
-        if(std::find(ignoreList.begin(), ignoreList.end(), entries[i].filename().string()) != ignoreList.end()) continue;
+        if(std::find(DirectoryStruct::ignoreList.begin(), DirectoryStruct::ignoreList.end(), entries[i].filename().string()) != DirectoryStruct::ignoreList.end()) continue;
 
         bool last = (i == entries.size() - 1);
         
@@ -64,6 +65,7 @@ std::vector<std::string> DirectoryStruct::GenerateStructTree(std::filesystem::pa
         newIndent = isRoot ? "" : newIndent;
 
         std::vector<std::string> innerDir = GenerateStructTree(entries[i], newIndent, false, last);
+        dirTree.reserve(dirTree.size() + innerDir.size());
         dirTree.insert(dirTree.end(), innerDir.begin(), innerDir.end());
     }
     
