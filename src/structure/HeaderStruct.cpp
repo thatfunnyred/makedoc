@@ -8,6 +8,8 @@ std::string HeaderStruct::GenerateHeader(std::string dirName)
 
     headerStruct += "<h1 style=\"font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px\" align=\"center\">MAKEDOC</h1> \n \n";
 
+    headerStruct += "<div align=\"center\">\n    <i style=\"color: #000000aa; margin-bottom: 24px\">Your Project Tagline Goes Here</i>\n    <p>\n \n        ![Version](https://img.shields.io/badge/version-0.0.1-blue?style=flat-square)\n        ![License](https://img.shields.io/badge/license-LICENSE-green?style=flat-square)\n        ![Build](https://img.shields.io/badge/build-passing-brightgreen?style=flat-square)\n        ![Downloads](https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square)\n \n    </p>\n    <p style=\"margin-top: -12px\">\n \n        [Documentation](https://google.com) · [Live Demo](https://google.com) · [Report Bug](https://google.com)\n \n    </p>\n</div> \n \n";
+
     headerStruct += "## About \n";
 
     headerStruct += "> This is a `short description` or a `tagline`, about to the **project** you are making. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. \n \n";

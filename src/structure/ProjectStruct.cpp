@@ -13,6 +13,7 @@
 
 std::string ProjectStruct::GenerateStruct(int projectType, std::string projectName, std::filesystem::path directory_path)
 {
+
     std::string projectStruct;
     std::vector<ProjectStruct::StructType> structTree = ProjectStruct::structTrees[projectType];
 
@@ -24,10 +25,13 @@ std::string ProjectStruct::GenerateStruct(int projectType, std::string projectNa
                 projectStruct += HeaderStruct::GenerateHeader(projectName); 
                 break;
             case Demo:
+                projectStruct += DemoStruct::GenerateDemo();
                 break;
             case Screenshot:
+                projectStruct += ScreenshotStruct::GenerateScreenshot();
                 break;
             case Features:
+                projectStruct += FeatureStruct::GenerateFeature();
                 break;
             case DirectoryTree:
                 projectStruct += DirectoryStruct::GenerateDirectory(directory_path);

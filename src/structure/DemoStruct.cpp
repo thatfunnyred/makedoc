@@ -1,6 +1,16 @@
 #include "structure/DemoStruct.hpp"
 
-std::string GenerateDemo()
+std::string DemoStruct::GenerateDemo()
 {
+    std::string demoStruct;
+
+    demoStruct += "## Demo \n";
+
+    demoStruct += "Take a closer look at this project and see how it works in action. \n<br /> \nExplore the live version of the project to experience its features, interface, and workflow firsthand. \n \n";
+
+    demoStruct += "<p align=\"center\"><a href=\"https://google.com\"><img src=\"https://img.shields.io/badge/🚀_Live_Demo-Visit_Website-2ea44f?style=for-the-badge\" alt=\"Live Demo\"/></a></p>";
+
+    demoStruct += "<p align=\"center\"><i>Want to explore the project locally? Clone the repository and follow the setup instructions below.</i></p> \n \n";
     
+    return demoStruct;
 }
