@@ -9,8 +9,7 @@
         <a href="YOUR_DOWNLOADS_URL"><img src="https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square" alt="Downloads"></a>
     </p>
     <p style="margin-top: -12px">
-        [Documentation](https://google.com) · [Live Demo](https://google.com) · [Report Bug](https://google.com)
-    </p>
+       <a href="https://google.com">Documentation</a> · <a href="https://google.com">Live Demo</a> · <a href="https://google.com">Report Bug</a>    </p>
 </div>
 
 ## About 
