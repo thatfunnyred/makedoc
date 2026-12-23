@@ -4,6 +4,7 @@
 
 #include "structure/DirectoryStruct.hpp"
 #include "structure/HeaderStruct.hpp"
+#include "structure/ProjectStruct.hpp"
 
 std::filesystem::path CreateReadmePath(std::filesystem::path& directory_path, int iteration = 0)
 {
@@ -18,10 +19,9 @@ std::filesystem::path CreateReadmePath(std::filesystem::path& directory_path, in
     return readme_path;
 }
 
-void WriteDoc(std::filesystem::path& directory_path)
+void WriteDoc(int projectType, std::filesystem::path& directory_path)
 {
-    std::string headerStruct = HeaderStruct::GenerateHeader(directory_path.filename().string());
-    std::string dirStruct = DirectoryStruct::GenerateStruct(directory_path);
+    std::string projectStruct = ProjectStruct::GenerateStruct(projectType, directory_path.filename().string(), directory_path);
 
     std::filesystem::path readme_path = CreateReadmePath(directory_path);
     std::ofstream file(readme_path);
@@ -32,16 +32,17 @@ void WriteDoc(std::filesystem::path& directory_path)
         exit(0);
     }
 
-    file << headerStruct << dirStruct;
+    file << projectStruct;
     file.close();
 
-    std::cout << "Wrote the readme at path: " << readme_path.string() << std::endl;
+    std::cout << "Created the readme at path: " << readme_path.string() << std::endl;
     exit(0);
 }
 
 int main()
 {
     std::filesystem::path directory_path = "./";
+    std::string projectType = "0";
     std::string input;
 
     std::cout << "Enter the path to the project you want to make doc for: ";
@@ -52,10 +53,25 @@ int main()
     {
         directory_path = input;
     }
+
+    if(!std::filesystem::exists(directory_path))    
+    {
+        std::cerr << "The given path to the project does not exists." << std::endl;
+        exit(0);
+    }
+    
+    std::cout << "default (no specification): 0" << std::endl;
+    std::cout << "website: 1" << std::endl;
+    std::cout << "game: 2" << std::endl;
+    std::cout << "cli: 3" << std::endl;
+    std::cout << "hardware: 4" << std::endl;
+    std::cout << "Select the type of project from above: ";
+
+    std::getline(std::cin, projectType);
     
     directory_path = std::filesystem::weakly_canonical(directory_path);
 
-    WriteDoc(directory_path);
+    WriteDoc(projectType[0] - '0', directory_path);
 
     return 0;
 }

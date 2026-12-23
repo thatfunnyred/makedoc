@@ -7,6 +7,17 @@ g++ -std=c++17 -static -static-libgcc -static-libstdc++ \
     src/main.cpp \
     src/structure/DirectoryStruct.cpp \
     src/structure/HeaderStruct.cpp \
+    src/structure/ProjectStruct.cpp \
+    src/structure/DemoStruct.cpp \
+    src/structure/FeatureStruct.cpp \
+    src/structure/ExampleStruct.cpp \
+    src/structure/ScreenshotStruct.cpp \
+    src/structure/GameInfoStruct.cpp \
+    src/structure/InstallationStruct.cpp \
+    src/structure/InstructionStruct.cpp \
+    src/structure/UsageStruct.cpp \
+    src/structure/WorkflowStruct.cpp \
+    src/structure/LicenseStruct.cpp \
     -o test/makedoc.exe
 
 if [ $? -eq 0 ]; then

@@ -2,28 +2,22 @@
 
 #include "structure/DirectoryStruct.hpp"
 
-std::string DirectoryStruct::GenerateStruct(std::filesystem::path directory_path)
+std::string DirectoryStruct::GenerateDirectory(std::filesystem::path directory_path)
 {
     std::string dirStruct = "## DIRECTORY STRUCTURE \n The structure of the project through all important points. \n ``` \n";
-
-    if(!std::filesystem::exists(directory_path))    
-    {
-        std::cerr << "The given path to the project does not exists." << std::endl;
-        exit(0);
-    }
     
-    std::vector<std::string> dirTree = DirectoryStruct::GenerateStructTree(directory_path, "", true, true);
+    std::vector<std::string> dirTree = DirectoryStruct::GenerateDirectoryTree(directory_path, "", true, true);
     for(int i = 0; i < dirTree.size(); i++)
     {
         dirStruct += dirTree[i] + "\n";
     }
 
-    dirStruct += "\n ``` \n \n";
+    dirStruct += "\n ```";
 
     return dirStruct;
 }
 
-std::vector<std::string> DirectoryStruct::GenerateStructTree(std::filesystem::path directory_path, std::string indent, bool isRoot, bool isLast)
+std::vector<std::string> DirectoryStruct::GenerateDirectoryTree(std::filesystem::path directory_path, std::string indent, bool isRoot, bool isLast)
 {
     std::vector<std::string> dirTree;
     
@@ -64,7 +58,7 @@ std::vector<std::string> DirectoryStruct::GenerateStructTree(std::filesystem::pa
         std::string newIndent = indent + (isLast ? "  " : "│ ");
         newIndent = isRoot ? "" : newIndent;
 
-        std::vector<std::string> innerDir = GenerateStructTree(entries[i], newIndent, false, last);
+        std::vector<std::string> innerDir = GenerateDirectoryTree(entries[i], newIndent, false, last);
         dirTree.reserve(dirTree.size() + innerDir.size());
         dirTree.insert(dirTree.end(), innerDir.begin(), innerDir.end());
     }
