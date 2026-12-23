@@ -2,8 +2,6 @@
 #include <filesystem>
 #include <fstream>
 
-#include "structure/DirectoryStruct.hpp"
-#include "structure/HeaderStruct.hpp"
 #include "structure/ProjectStruct.hpp"
 
 std::filesystem::path CreateReadmePath(std::filesystem::path& directory_path, int iteration = 0)
@@ -65,9 +63,20 @@ int main()
     std::cout << "game: 2" << std::endl;
     std::cout << "cli: 3" << std::endl;
     std::cout << "hardware: 4" << std::endl;
-    std::cout << "Select the type of project from above: ";
+    std::cout << "Select the type of project from above (default = 0): ";
 
-    std::getline(std::cin, projectType);
+    std::getline(std::cin, input);
+
+    if(!input.empty())
+    {
+        projectType = input;
+    }
+
+    if(projectType[0] - '0' >= 5)
+    {
+        std::cerr << "The selected project type doesn't exist in structure tree." << std::endl;
+        exit(0);
+    }
     
     directory_path = std::filesystem::weakly_canonical(directory_path);
 

@@ -12,7 +12,7 @@ std::string DirectoryStruct::GenerateDirectory(std::filesystem::path directory_p
         dirStruct += dirTree[i] + "\n";
     }
 
-    dirStruct += "\n ```";
+    dirStruct += "\n ``` \n \n";
 
     return dirStruct;
 }

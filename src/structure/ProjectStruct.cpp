@@ -1,6 +1,15 @@
 #include "structure/ProjectStruct.hpp"
 #include "structure/HeaderStruct.hpp"
 #include "structure/DirectoryStruct.hpp"
+#include "structure/ExampleStruct.hpp"
+#include "structure/FeatureStruct.hpp"
+#include "structure/GameInfoStruct.hpp"
+#include "structure/InstallationStruct.hpp"
+#include "structure/InstructionStruct.hpp"
+#include "structure/LicenseStruct.hpp"
+#include "structure/ScreenshotStruct.hpp"
+#include "structure/UsageStruct.hpp"
+#include "structure/WorkflowStruct.hpp"
 
 std::string ProjectStruct::GenerateStruct(int projectType, std::string projectName, std::filesystem::path directory_path)
 {
@@ -12,7 +21,7 @@ std::string ProjectStruct::GenerateStruct(int projectType, std::string projectNa
         switch(structTree[i])
         {
             case Header:
-                projectStruct += HeaderStruct::GenerateHeader(projectName) + "\n \n"; 
+                projectStruct += HeaderStruct::GenerateHeader(projectName); 
                 break;
             case Demo:
                 break;
@@ -21,7 +30,7 @@ std::string ProjectStruct::GenerateStruct(int projectType, std::string projectNa
             case Features:
                 break;
             case DirectoryTree:
-                projectStruct += DirectoryStruct::GenerateDirectory(directory_path) + "\n \n";
+                projectStruct += DirectoryStruct::GenerateDirectory(directory_path);
                 break;
             case GameInfo:
                 break;
@@ -34,8 +43,10 @@ std::string ProjectStruct::GenerateStruct(int projectType, std::string projectNa
             case Examples:
                 break;
             case Workflow:
+                projectStruct += WorkflowStruct::GenerateWorkflow();
                 break;
             case License:
+                projectStruct += LicenseStruct::GenerateLicense();
                 break;
             default:
                 break;
