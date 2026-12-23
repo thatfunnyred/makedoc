@@ -13,7 +13,7 @@ std::string ExampleStruct::GenerateExample()
 
     for(int i = 0; i < 2; i++)
     {
-        exampleStruct += "<img src=\"https://placehold.co/600x400\" style=\"height: 300px; width: 48%;\"/> \n";
+        exampleStruct += "<img src=\"https://placehold.co/600x400\" style=\"height: 20vw; width: 32vw;\"/> \n";
     }
 
     exampleStruct += " \n";
