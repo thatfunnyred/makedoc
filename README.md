@@ -23,7 +23,7 @@ _Screenshots of some cool `README.md` sections made with **MAKEDOC**._
 <img src="resources/1.png" style="height: 300px; width: 48%;" /> 
 <img src="resources/2.png" style="height: 300px; width: 48%;" /> 
 <img src="resources/3.png" style="height: 300px; width: 48%;" /> 
-<img src="resources/4.png" style="height: 300px; width: 48%; /> 
+<img src="resources/4.png" style="height: 300px; width: 48%;" /> 
 <div>
  
 ## Features 
