@@ -6,7 +6,7 @@ std::string ExampleStruct::GenerateExample()
 
     exampleStruct += "## Example \n";
 
-    exampleStruct += "Documentation for a small **indie game**. \n";
+    exampleStruct += "DLorem ipsum dolor sit amet, consectetur **adipiscing** elit. \n";
 
     exampleStruct += "<div style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 8px\"> \n";
 

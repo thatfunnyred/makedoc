@@ -84,15 +84,18 @@ Documentation for a small **indie game**.
 ## Workflow 
 > This shows on what goes on under the hood of the project. 
 <br /> 
+
 ```mermaid 
 flowchart TD 
-A[Start] --> B{Is valid?} 
-B --> |Yes| C[Process data] 
-B --> |No| D[Log error] 
-C --> E[End] 
-D --> E 
- P[Start] --> Q{Is valid?} 
-Q --> |Yes| R[Process data]``` 
+    A[Start] --> B{Is valid?} 
+    B --> |Yes| C[Process data] 
+    B --> |No| D[Log error] 
+    C --> E[End] 
+    D --> E 
+
+    P[Start] --> Q{Is valid?} 
+    Q --> |Yes| R[Process data]
+``` 
  
 ## License 
 This is free software: you can redistribute it and/or modify it under the terms of the **"some"-clause** License. A copy of this license is provided in `LICENSE.txt`. 

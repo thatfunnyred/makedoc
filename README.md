@@ -120,11 +120,11 @@ Enter the path to the project you want to make doc for:
 ``` 
  
 ``` 
-default:  0 
-website:  1 
-game:     2 
-cli:      3 
-hardware: 4 
+0: default
+1: website
+2: game 
+3: cli 
+4: hardware 
 Select the type of project from above (default = 0): 
 ``` 
  
