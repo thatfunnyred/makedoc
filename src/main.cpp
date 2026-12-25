@@ -17,9 +17,9 @@ std::filesystem::path CreateReadmePath(std::filesystem::path& directory_path, in
     return readme_path;
 }
 
-void WriteDoc(int projectType, std::filesystem::path& directory_path)
+void WriteDoc(int projectType, bool includeGit, std::filesystem::path& directory_path)
 {
-    std::string projectStruct = ProjectStruct::GenerateStruct(projectType, directory_path.filename().string(), directory_path);
+    std::string projectStruct = ProjectStruct::GenerateStruct(projectType, includeGit, directory_path.filename().string(), directory_path);
 
     std::filesystem::path readme_path = CreateReadmePath(directory_path);
     std::ofstream file(readme_path);
@@ -41,6 +41,7 @@ int main()
 {
     std::filesystem::path directory_path = "./";
     std::string projectType = "0";
+    bool includeGit = true;
     std::string input;
 
     std::cout << "Enter the path to the project you want to make doc for: ";
@@ -63,6 +64,7 @@ int main()
     std::cout << "2) game" << std::endl;
     std::cout << "3) cli" << std::endl;
     std::cout << "4) hardware" << std::endl;
+    std::cout << "5) system" << std::endl;
     std::cout << "Select the type of project from above (default = 0): ";
 
     std::getline(std::cin, input);
@@ -77,10 +79,25 @@ int main()
         std::cerr << "The selected project type doesn't exist in structure tree." << std::endl;
         exit(0);
     }
+
+    std::cout << "use .gitignore to ignore unwanted files in the project tree (y/n): ";
+
+    std::getline(std::cin, input);
+
+    if(!input.empty())
+    {
+        includeGit = input == "y" || input == "yes"; 
+    }
+
+    if(input != "yes" && input != "y" && input != "no" && input != "n")
+    {
+        std::cerr << "please select the correct option, no option exists with the name " + input << std::endl;
+        exit(0);
+    }
     
     directory_path = std::filesystem::weakly_canonical(directory_path);
 
-    WriteDoc(projectType[0] - '0', directory_path);
+    WriteDoc(projectType[0] - '0', includeGit, directory_path);
 
     return 0;
 }

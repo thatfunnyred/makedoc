@@ -39,9 +39,10 @@ class ProjectStruct
         {Header, Demo, Screenshot, License},
         {Header, Demo, GameInfo, Screenshot, Installation, License},
         {Header, Installation, Features, Usage, Examples, Workflow, License},
-        {Header, Instruction, Screenshot, License}
+        {Header, Instruction, Screenshot, License},
+        {Header, License}
         };
 
     public:
-        static std::string GenerateStruct(int projectType, std::string projectName, std::filesystem::path directory_path);
+        static std::string GenerateStruct(int projectType, bool includeGit, std::string projectName, std::filesystem::path directory_path);
 };

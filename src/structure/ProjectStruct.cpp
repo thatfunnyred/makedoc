@@ -11,7 +11,7 @@
 #include "structure/UsageStruct.hpp"
 #include "structure/WorkflowStruct.hpp"
 
-std::string ProjectStruct::GenerateStruct(int projectType, std::string projectName, std::filesystem::path directory_path)
+std::string ProjectStruct::GenerateStruct(int projectType, bool includeGit, std::string projectName, std::filesystem::path directory_path)
 {
 
     std::string projectStruct;
@@ -34,7 +34,7 @@ std::string ProjectStruct::GenerateStruct(int projectType, std::string projectNa
                 projectStruct += FeatureStruct::GenerateFeature();
                 break;
             case DirectoryTree:
-                projectStruct += DirectoryStruct::GenerateDirectory(directory_path);
+                projectStruct += DirectoryStruct::GenerateDirectory(includeGit, directory_path);
                 break;
             case GameInfo:
                 projectStruct += GameInfoStruct::GenerateGameInfo();
