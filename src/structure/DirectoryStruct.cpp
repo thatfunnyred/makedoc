@@ -55,7 +55,7 @@ void DirectoryStruct::GetIncludedFiles(std::filesystem::path& directory_path)
 
 std::string DirectoryStruct::GenerateDirectory(bool includeGit, std::filesystem::path directory_path)
 {
-    std::string dirStruct = "## DIRECTORY STRUCTURE \nThe structure of the project through all important points. \n``` \n";
+    std::string dirStruct = "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/sitemap.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/sitemap.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  DIRECTORY STRUCTURE\n</h2>\nThe structure of the project through all important points. \n``` \n";
     
     if(includeGit)
     {

@@ -4,7 +4,7 @@ std::string ExampleStruct::GenerateExample()
 {
     std::string exampleStruct;
 
-    exampleStruct += "## Example \n";
+    exampleStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/clipboard.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/clipboard.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Examples\n</h2>\n";
 
     exampleStruct += "DLorem ipsum dolor sit amet, consectetur **adipiscing** elit. \n";
 

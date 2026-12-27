@@ -4,7 +4,7 @@ std::string InstructionStruct::GenerateInstruction()
 {
     std::string instructionStruct;
 
-    instructionStruct += "## Instructions \n";
+    instructionStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/list-ol.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/list-ol.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Instructions\n</h2>\n";
 
     instructionStruct += "> Follow these steps to assemble, configure, and operate the hardware project. \n \n";
 

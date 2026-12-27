@@ -1,33 +1,51 @@
 <h1 style="font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px" align="center">makedoc</h1> 
  
 <div align="center">
-    <i style="color: #000000aa; margin-bottom: 24px">Your Project Tagline Goes Here</i>
+    <i>A terminal made by red</i>
     <p>
-        <a href="YOUR_VERSION_URL"><img src="https://img.shields.io/badge/version-0.0.1-blue?style=flat-square" alt="Version"></a>
-        <a href="YOUR_LICENSE_URL"><img src="https://img.shields.io/badge/license-LICENSE-green?style=flat-square" alt="License"></a>
-        <a href="YOUR_BUILD_URL"><img src="https://img.shields.io/badge/build-passing-brightgreen?style=flat-square" alt="Build Status"></a>
-        <a href="YOUR_DOWNLOADS_URL"><img src="https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square" alt="Downloads"></a>
+        <a href="https://github.com/USER/REPO/releases"><img src="https://img.shields.io/github/v/release/USER/REPO?style=flat-square" alt="Version"></a>
+        <a href="https://github.com/USER/REPO/blob/main/LICENSE"><img src="https://img.shields.io/github/license/USER/REPO?style=flat-square" alt="License"></a>
+        <a href="https://github.com/USER/REPO/actions"><img src="https://img.shields.io/github/actions/workflow/status/USER/REPO/build.yml?style=flat-square" alt="Build Status"></a>
+        <a href="https://github.com/USER/REPO/releases"><img src="https://img.shields.io/github/downloads/USER/REPO/total?style=flat-square" alt="Downloads"></a>
     </p>
-    <p style="margin-top: -12px">
-        <a href="https://google.com">Documentation</a> · <a href="https://google.com">Live Demo</a> · <a href="https://google.com">Report Bug</a>
+    <p>
+        <a href="https://github.com/USER/REPO#readme">Documentation</a> · <a href="https://github.com/USER/REPO/releases/latest">Download</a> · <a href="https://github.com/USER/REPO/issues/new">Report Bug</a>
     </p>
 </div>
 
-## About 
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/circle-info.svg?color=white">
+    <img src="https://api.iconify.design/fa6-solid/circle-info.svg?color=black" height="20" alt="">
+  </picture>
+  About
+</h2>
 > This is a `short description` or a `tagline`, about to the **project** you are making. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
  
 This is a rather exaplanative description for your project. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec eu nisl ultrices, semper augue non, ultricies massa. Sed vitae nunc non ipsum rutrum gravida id at eros. Maecenas ac tincidunt augue. Duis tincidunt ante sed nibh venenatis sagittis. Mauris faucibus mauris ipsum. Vestibulum mattis placerat urna, tincidunt ultricies augue condimentum ac. Mauris tincidunt dapibus venenatis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Cras sodales sapien at ante sodales, vitae placerat ex porttitor. 
  
-## Screenshot 
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/film.svg?color=white">
+    <img src="https://api.iconify.design/fa6-solid/film.svg?color=black" height="20" alt="">
+  </picture>
+  Screenshots
+</h2>
 _Display a few screenshot of you **working project**._ 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
-<img src="https://placehold.co/600x400" style="width: 48%" /> 
-<img src="https://placehold.co/600x400" style="width: 48%" /> 
-<img src="https://placehold.co/600x400" style="width: 48%" /> 
-<img src="https://placehold.co/600x400" style="width: 48%" /> 
+<img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;" /> 
+<img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;" /> 
+<img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;" /> 
+<img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;" /> 
 <div>
  
-## Features 
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/circle-nodes.svg?color=white">
+    <img src="https://api.iconify.design/fa6-solid/cirlce-nodes.svg?color=black" height="20" alt="">
+  </picture>
+  Features
+</h2>
 - _**Feature list 1**_ 
   - add sub features 1 
   - add sub features 2 
@@ -43,7 +61,13 @@ _Display a few screenshot of you **working project**._
 - feature 4 
 - feature 5 
  
-## DIRECTORY STRUCTURE 
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/sitemap.svg?color=white">
+    <img src="https://api.iconify.design/fa6-solid/sitemap.svg?color=black" height="20" alt="">
+  </picture>
+  DIRECTORY STRUCTURE
+</h2>
 The structure of the project through all important points. 
 ``` 
 makedoc
@@ -66,6 +90,11 @@ makedoc
 │ └─main.cpp
 │ 
 ├─test
+│ ├─makedoc-macos-arm64
+│ ├─makedoc-macos-x86_64
+│ ├─makedoc-x86_64.exe
+│ ├─makedoc-linux-x86_64
+│ ├─makedoc-linux-arm64
 │ └─makedoc.exe
 │ 
 ├─include
@@ -85,13 +114,31 @@ makedoc
 │   └─LicenseStruct.hpp
 │ 
 ├─examples
+│ ├─HARDWARE.md
+│ ├─DEFAULT.md
+│ ├─GAME.md
+│ ├─WEBSITE.md
+│ └─CLI.md
+│ 
+├─resources
+│ ├─1.png
+│ ├─2.png
+│ ├─3.png
+│ └─4.png
 │ 
 ├─LICENSE
-└─build.sh
+├─build.sh
+└─README.md
 
 ``` 
  
-## Installation 
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/download.svg?color=white">
+    <img src="https://api.iconify.design/fa6-solid/download.svg?color=black" height="20" alt="">
+  </picture>
+  Installation
+</h2>
 <div style="height: 1px; width: 100%;"></div> 
  
 1. <p style="color: #000000aa; margin-left: 4px;">Clone the github repo and cd into the makedoc.</p>
@@ -113,7 +160,13 @@ cd makedoc
 ./test/makedoc.exe 
 ``` 
  
-## Usage 
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/caret-down.svg?color=white">
+    <img src="https://api.iconify.design/fa6-solid/caret-down.svg?color=black" height="20" alt="">
+  </picture>
+  Usage
+</h2>
 > <p style="color: #000000ba; margin-left: -4px;">Use to create documentation for your project with a single command.</p> 
  
 ``` 
@@ -132,6 +185,11 @@ Select the type of project from above (default = 0):
  
 Creates the documentation for the specified directory and project. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec eu nisl ultrices, semper augue non, ultricies massa. Sed vitae nunc non ipsum rutrum gravida id at eros. 
  
-## License 
-This is free software: you can redistribute it and/or modify it under the terms of the **"some"-clause** License. A copy of this license is provided in `LICENSE.txt`. 
- 
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-solid/copyright.svg?color=white">
+    <img src="https://api.iconify.design/fa6-solid/copyright.svg?color=black" height="20" alt="">
+  </picture>
+  License
+</h2>
+This project is licensed under the **Apache License**. You are free to use, modify, and distribute this project under the terms and conditions of the `license`.
