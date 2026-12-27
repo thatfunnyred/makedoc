@@ -4,7 +4,7 @@ std::string UsageStruct::GenerateUsage()
 {
     std::string usageStruct;
 
-    usageStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/caret-down.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/caret-down.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Usage\n</h2>\n";
+    usageStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/caret-down.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/caret-down.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Usage\n</h2> \n\n";
 
     usageStruct += "> <p style=\"color: #000000ba; margin-left: -4px;\">Use to create documentation for your project with a single command.</p> \n \n";
 

@@ -4,7 +4,7 @@ std::string DemoStruct::GenerateDemo()
 {
     std::string demoStruct;
 
-    demoStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/shapes.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/shapes.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Demo\n</h2>\n";
+    demoStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/shapes.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/shapes.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Demo\n</h2>\n\n";
 
     demoStruct += "Take a closer look at this project and see how it works in action. \n<br /> \nExplore the live version of the project to experience its features, interface, and workflow firsthand. \n \n";
 

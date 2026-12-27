@@ -21,7 +21,7 @@ std::string LicenseStruct::GenerateLicense()
 
     std::string licenseStruct;
 
-    licenseStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/copyright.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/copyright.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  License\n</h2>\n";
+    licenseStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/copyright.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/copyright.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  License\n</h2> \n\n";
 
     licenseStruct += licenseText;
 

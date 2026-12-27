@@ -4,7 +4,7 @@ std::string InstallationStruct::GenerateInstallation()
 {
     std::string installationStruct;
 
-    installationStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/download.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/download.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Installation\n</h2>\n";
+    installationStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/download.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/download.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Installation\n</h2> \n\n";
     
     installationStruct += "<div style=\"height: 1px; width: 100%;\"></div> \n \n";
 

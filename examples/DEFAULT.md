@@ -20,6 +20,7 @@
   </picture>
   About
 </h2>
+
 > This is a `short description` or a `tagline`, about to the **project** you are making. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
  
 This is a rather exaplanative description for your project. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec eu nisl ultrices, semper augue non, ultricies massa. Sed vitae nunc non ipsum rutrum gravida id at eros. Maecenas ac tincidunt augue. Duis tincidunt ante sed nibh venenatis sagittis. Mauris faucibus mauris ipsum. Vestibulum mattis placerat urna, tincidunt ultricies augue condimentum ac. Mauris tincidunt dapibus venenatis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Cras sodales sapien at ante sodales, vitae placerat ex porttitor. 
@@ -31,6 +32,7 @@ This is a rather exaplanative description for your project. Lorem ipsum dolor si
   </picture>
   Screenshots
 </h2>
+
 _Display a few screenshot of you **working project**._ 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
 <img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;" /> 
@@ -46,6 +48,7 @@ _Display a few screenshot of you **working project**._
   </picture>
   Features
 </h2>
+
 - _**Feature list 1**_ 
   - add sub features 1 
   - add sub features 2 
@@ -68,6 +71,7 @@ _Display a few screenshot of you **working project**._
   </picture>
   DIRECTORY STRUCTURE
 </h2>
+
 The structure of the project through all important points. 
 ``` 
 makedoc
@@ -139,6 +143,7 @@ makedoc
   </picture>
   Installation
 </h2>
+
 <div style="height: 1px; width: 100%;"></div> 
  
 1. <p style="color: #000000aa; margin-left: 4px;">Clone the github repo and cd into the makedoc.</p>
@@ -167,6 +172,7 @@ cd makedoc
   </picture>
   Usage
 </h2>
+
 > <p style="color: #000000ba; margin-left: -4px;">Use to create documentation for your project with a single command.</p> 
  
 ``` 
@@ -192,4 +198,5 @@ Creates the documentation for the specified directory and project. Lorem ipsum d
   </picture>
   License
 </h2>
+
 This project is licensed under the **Apache License**. You are free to use, modify, and distribute this project under the terms and conditions of the `license`.

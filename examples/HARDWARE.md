@@ -20,6 +20,7 @@
   </picture>
   About
 </h2>
+
 > This is a `short description` or a `tagline`, about to the **project** you are making. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
  
 This is a rather exaplanative description for your project. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec eu nisl ultrices, semper augue non, ultricies massa. Sed vitae nunc non ipsum rutrum gravida id at eros. Maecenas ac tincidunt augue. Duis tincidunt ante sed nibh venenatis sagittis. Mauris faucibus mauris ipsum. Vestibulum mattis placerat urna, tincidunt ultricies augue condimentum ac. Mauris tincidunt dapibus venenatis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Cras sodales sapien at ante sodales, vitae placerat ex porttitor. 
@@ -31,6 +32,7 @@ This is a rather exaplanative description for your project. Lorem ipsum dolor si
   </picture>
   Instructions
 </h2>
+
 > Follow these steps to assemble, configure, and operate the hardware project. 
  
 ### Requirements 
@@ -61,6 +63,7 @@ YOUR_UPLOAD_COMMAND
   </picture>
   Screenshots
 </h2>
+
 _Display a few screenshot of you **working project**._ 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
 <img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;" /> 
@@ -76,4 +79,5 @@ _Display a few screenshot of you **working project**._
   </picture>
   License
 </h2>
+
 This project is licensed under the **Apache License**. You are free to use, modify, and distribute this project under the terms and conditions of the `license`.

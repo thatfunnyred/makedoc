@@ -4,7 +4,7 @@ std::string GameInfoStruct::GenerateGameInfo()
 {
     std::string gameInfoStruct;
 
-    gameInfoStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/gamepad.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/gamepad.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Game Info\n</h2>\n";
+    gameInfoStruct += "<h2>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.iconify.design/fa6-solid/gamepad.svg?color=white\">\n    <img src=\"https://api.iconify.design/fa6-solid/gamepad.svg?color=black\" height=\"20\" alt=\"\">\n  </picture>\n  Game Info\n</h2> \n\n";
 
     gameInfoStruct += "> A short tag-line for the game \n \n";
 
