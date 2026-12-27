@@ -80,7 +80,7 @@ int main()
         exit(0);
     }
 
-    std::cout << "use .gitignore to ignore unwanted files in the project tree (y/n): ";
+    std::cout << "use .gitignore to ignore unwanted files in the project tree [Y/n]: ";
 
     std::getline(std::cin, input);
 
@@ -89,7 +89,7 @@ int main()
         includeGit = input == "y" || input == "yes"; 
     }
 
-    if(input != "yes" && input != "y" && input != "no" && input != "n")
+    if(input != "yes" && input != "y" && input != "no" && input != "n" && !input.empty())
     {
         std::cerr << "please select the correct option, no option exists with the name " + input << std::endl;
         exit(0);
