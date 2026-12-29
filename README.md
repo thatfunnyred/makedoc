@@ -14,6 +14,7 @@
 
 ## WHY
 > Why did I **Build** this?
+
 I built this CLI because I was tired of writing the entire structure of my readmes all over again, or copy and paste the structure from my old projects, and because I have seen many readmes of teenagers, being very off putting, yes they put effort, and I love that- But the overall readme is very unstructured, this CLI could be a learning to point for creating better and more readable readme.
 
 ## About 
