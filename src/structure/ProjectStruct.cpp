@@ -3,6 +3,8 @@
 #include "structure/DirectoryStruct.hpp"
 #include "structure/ExampleStruct.hpp"
 #include "structure/FeatureStruct.hpp"
+#include "structure/WhyStruct.hpp"
+#include "structure/TOBStruct.hpp"
 #include "structure/GameInfoStruct.hpp"
 #include "structure/InstallationStruct.hpp"
 #include "structure/InstructionStruct.hpp"
@@ -23,6 +25,9 @@ std::string ProjectStruct::GenerateStruct(int projectType, bool includeGit, std:
         {
             case Header:
                 projectStruct += HeaderStruct::GenerateHeader(projectName); 
+                break;
+            case Why:
+                projectStruct += WhyStruct::GenerateWhy();
                 break;
             case Demo:
                 projectStruct += DemoStruct::GenerateDemo();
@@ -56,6 +61,14 @@ std::string ProjectStruct::GenerateStruct(int projectType, bool includeGit, std:
                 break;
             case License:
                 projectStruct += LicenseStruct::GenerateLicense();
+                break;
+            case TOB:
+                projectStruct += TOBStruct::GenerateTOB();
+
+                for (int j = i + 1; j < structTree.size(); j++)
+                {
+                    projectStruct += "- [" + ProjectStruct::structTitles[structTree[j]] + "](" + ProjectStruct::structTitles[structTree[j]] + ") \n";
+                }
                 break;
             default:
                 break;

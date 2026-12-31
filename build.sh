@@ -22,6 +22,8 @@ read -rp "Enter selection [1-6]: " choice
 COMMON_SOURCES=(
     src/main.cpp
     src/structure/DirectoryStruct.cpp
+    src/structure/TOBStruct.cpp
+    src/structure/WhyStruct.cpp
     src/structure/HeaderStruct.cpp
     src/structure/ProjectStruct.cpp
     src/structure/DemoStruct.cpp
