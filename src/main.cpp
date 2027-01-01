@@ -4,6 +4,8 @@
 
 #include "structure/ProjectStruct.hpp"
 
+const std::string VERSION = "1.0.0";
+
 std::filesystem::path CreateReadmePath(std::filesystem::path& directory_path, int iteration = 0)
 {
     std::string fileName = "README" + (iteration > 0 ? "-" + std::to_string(iteration) : "") + ".md";
@@ -37,39 +39,53 @@ void WriteDoc(int projectType, bool includeGit, std::filesystem::path& directory
     exit(0);
 }
 
+void PrintHelp()
+{
+    std::cout << 
+        "MAKEDOC - README Generator\n\n"
+        "Usage:\n"
+        "  makedoc [options]\n\n"
+        "Options:\n"
+        "  -h, --help                  Show this help message\n"
+        "  -v, --version               Show version information\n"
+        "  --build path/to/dir         Build your README.md" << std::endl;
+}
+
+void PrintVersion()
+{
+    std::cout << "MAKEDOC v" << VERSION << std::endl;
+}
+
+void PrintError()
+{
+    std::cout << "Invalid command entered, please use the command 'makedoc --help'" << std::endl;
+}
+
 int main(int argc, char* args[])
 {
-    if(argc != 2)
+    if(argc > 3)
     {
-        std::cout << "Please enter the command like makedoc --(build|help|version)" << std::endl;
+        PrintError();
         return 0;
     }
 
     std::string arg = args[1];
 
-    if(arg == "--help" || arg == "-h")
+    if((arg == "--help" || arg == "-h") && argc == 2)
     {
-        std::cout << 
-        "MAKEDOC - README Generator\n\n"
-        "Usage:\n"
-        "  makedoc [options]\n\n"
-        "Options:\n"
-        "  -h, --help       Show this help message\n"
-        "  -v, --version    Show version information\n"
-        "  --build          Build your README.md" << std::endl;
-
+        PrintHelp();
         return 0;
     }
 
-    if(arg == "--version" || arg == "-v")
+    if((arg == "--version" || arg == "-v") && argc == 2)
     {
-        std::cout << "MAKEDOC v1.0.0" << std::endl;
+        PrintVersion();
         return 0;
     }
 
     if(arg != "--build" && arg != "-b")
     {
-        std::cout << "Please enter the command like makedoc --(build|help|version)" << std::endl;
+        PrintError();
         return 0;
     }
 
@@ -78,13 +94,10 @@ int main(int argc, char* args[])
     bool includeGit = true;
     std::string input;
 
-    std::cout << "Enter the path to the project you want to make doc for: ";
-
-    std::getline(std::cin, input);
-
-    if(!input.empty())
+    if(argc == 3)
     {
-        directory_path = input;
+        std::string path = args[2];
+        directory_path = path;
     }
 
     if(!std::filesystem::exists(directory_path))    
