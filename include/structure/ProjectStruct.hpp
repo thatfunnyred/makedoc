@@ -1,8 +1,13 @@
 #pragma once 
 
+#include <iostream>
 #include <filesystem>
 #include <vector>
+#include <string>
+#include <cctype>
 
+#include "structure/WhyStruct.hpp"
+#include "structure/TOBStruct.hpp"
 #include "structure/DirectoryStruct.hpp"
 #include "structure/HeaderStruct.hpp"
 #include "structure/DemoStruct.hpp"
@@ -21,6 +26,8 @@
 class ProjectStruct
 {
     private:
+
+        // pre-defined types for structures
         enum StructType {
             Header,
             Why,
@@ -37,7 +44,8 @@ class ProjectStruct
             Workflow,
             License
         };
-
+        
+        // titles and #links for every structure type
         inline static std::unordered_map<StructType, std::string> structTitles = {
                 {Header, "header"},
                 {Why, "why?"},
@@ -53,7 +61,8 @@ class ProjectStruct
                 {Workflow, "workflow"},
                 {License, "license"}
             };
-
+        
+        // populated structure tree for every type of project
         inline static std::vector<std::vector<StructType>> structTrees = {
         {Header, TOB, Why, Screenshot, Features, DirectoryTree, Installation, Usage, License},
         {Header, TOB, Why, Demo, Screenshot, License},

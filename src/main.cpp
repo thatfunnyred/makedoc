@@ -4,7 +4,7 @@
 
 #include "structure/ProjectStruct.hpp"
 
-const std::string VERSION = "1.0.0";
+const std::string VERSION = "0.0.4";
 
 std::filesystem::path CreateReadmePath(std::filesystem::path& directory_path, int iteration = 0)
 {
@@ -63,7 +63,7 @@ void PrintError()
 
 int main(int argc, char* args[])
 {
-    if(argc > 3)
+    if(argc > 3 || argc < 2)
     {
         PrintError();
         return 0;

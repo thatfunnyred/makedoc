@@ -14,7 +14,9 @@ CMakeFiles/makedoc.dir/src/main.cpp.o
  /home/red/development/makedoc/include/structure/LicenseStruct.hpp
  /home/red/development/makedoc/include/structure/ProjectStruct.hpp
  /home/red/development/makedoc/include/structure/ScreenshotStruct.hpp
+ /home/red/development/makedoc/include/structure/TOBStruct.hpp
  /home/red/development/makedoc/include/structure/UsageStruct.hpp
+ /home/red/development/makedoc/include/structure/WhyStruct.hpp
  /home/red/development/makedoc/include/structure/WorkflowStruct.hpp
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h

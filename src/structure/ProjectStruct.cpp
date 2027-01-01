@@ -1,17 +1,4 @@
 #include "structure/ProjectStruct.hpp"
-#include "structure/HeaderStruct.hpp"
-#include "structure/DirectoryStruct.hpp"
-#include "structure/ExampleStruct.hpp"
-#include "structure/FeatureStruct.hpp"
-#include "structure/WhyStruct.hpp"
-#include "structure/TOBStruct.hpp"
-#include "structure/GameInfoStruct.hpp"
-#include "structure/InstallationStruct.hpp"
-#include "structure/InstructionStruct.hpp"
-#include "structure/LicenseStruct.hpp"
-#include "structure/ScreenshotStruct.hpp"
-#include "structure/UsageStruct.hpp"
-#include "structure/WorkflowStruct.hpp"
 
 std::string ProjectStruct::GenerateStruct(int projectType, bool includeGit, std::string projectName, std::filesystem::path directory_path)
 {
@@ -19,7 +6,7 @@ std::string ProjectStruct::GenerateStruct(int projectType, bool includeGit, std:
     std::string projectStruct;
     std::vector<ProjectStruct::StructType> structTree = ProjectStruct::structTrees[projectType];
 
-    for(int i = 0; i < structTree.size(); i++)
+    for(int i = 0; i < (int)structTree.size(); i++)
     {
         switch(structTree[i])
         {
@@ -65,9 +52,11 @@ std::string ProjectStruct::GenerateStruct(int projectType, bool includeGit, std:
             case TOB:
                 projectStruct += TOBStruct::GenerateTOB();
 
-                for (int j = i + 1; j < structTree.size(); j++)
+                for (int j = i + 1; j < (int)structTree.size(); j++)
                 {
-                    projectStruct += "- [" + ProjectStruct::structTitles[structTree[j]] + "](" + ProjectStruct::structTitles[structTree[j]] + ") \n";
+                    std::string title = ProjectStruct::structTitles[structTree[j]];
+                    title[0] = std::toupper(title[0]);
+                    projectStruct += "- [" + title + "](#" + ProjectStruct::structTitles[structTree[j]] + ") \n";
                 }
 
                 projectStruct += " \n";

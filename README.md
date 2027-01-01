@@ -26,12 +26,12 @@ Overall this program is written in *C++*, it is quick and light weight. It can c
 
 _Jump to what you want to **know** about._ 
  
-- [screenshots](screenshots) 
-- [features](features) 
-- [directory-struct](directory-struct) 
-- [installation](installation) 
-- [usage](usage) 
-- [license](license) 
+- [screenshots](#screenshots) 
+- [features](#features) 
+- [directory-struct](#directory-struct) 
+- [installation](#installation) 
+- [usage](#usage) 
+- [license](#license) 
  
 ## Screenshot 
 _Screenshots of some cool `README.md` sections made with **MAKEDOC**._ 
@@ -154,10 +154,9 @@ makedoc --help, --version, --build
 > <p style="color: #000000ba; margin-left: -4px;">Use to create <i>documentation</i> for your project with a single command.</p> 
  
 ``` 
->> ./test/makedoc.exe 
-Enter the path to the project you want to make doc for: 
+>> makedoc -b path/to/dir 
 ``` 
- 
+
 ``` 
 0: default
 1: website
@@ -166,9 +165,8 @@ Enter the path to the project you want to make doc for:
 4: hardware 
 Select the type of project from above (default = 0): 
 ``` 
- 
+
 Create the `documentation` for any project directory by providing the `path`, also specify the type of the project to create a **README.md** corresponding to the select project type.
- 
+
 ## License 
 This project is licensed under the **Apache License 2.0**. You are free to use, modify, and distribute this project under the terms and conditions of the `license`.
- 

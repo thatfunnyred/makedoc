@@ -13,7 +13,9 @@ CMakeFiles/makedoc.dir/src/main.cpp.o: /home/red/development/makedoc/src/main.cp
   /home/red/development/makedoc/include/structure/LicenseStruct.hpp \
   /home/red/development/makedoc/include/structure/ProjectStruct.hpp \
   /home/red/development/makedoc/include/structure/ScreenshotStruct.hpp \
+  /home/red/development/makedoc/include/structure/TOBStruct.hpp \
   /home/red/development/makedoc/include/structure/UsageStruct.hpp \
+  /home/red/development/makedoc/include/structure/WhyStruct.hpp \
   /home/red/development/makedoc/include/structure/WorkflowStruct.hpp \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
@@ -3003,8 +3005,6 @@ CMakeFiles/makedoc.dir/src/structure/DirectoryStruct.cpp.o:
 
 /home/red/development/makedoc/src/structure/TOBStruct.cpp:
 
-/home/red/development/makedoc/include/structure/TOBStruct.hpp:
-
 /home/red/development/makedoc/src/structure/ProjectStruct.cpp:
 
 /home/red/development/makedoc/src/structure/LicenseStruct.cpp:
@@ -3047,23 +3047,15 @@ CMakeFiles/makedoc.dir/src/structure/InstructionStruct.cpp.o:
 
 /usr/include/linux/stddef.h:
 
+/usr/include/gnu/stubs-64.h:
+
 /usr/include/c++/16/bits/refwrap.h:
-
-/home/red/development/makedoc/src/structure/HeaderStruct.cpp:
-
-/usr/include/c++/16/bits/istream.tcc:
-
-/usr/include/c++/16/cerrno:
 
 /usr/include/c++/16/bits/hash_bytes.h:
 
 /usr/include/c++/16/bits/erase_if.h:
 
 /usr/include/c++/16/bits/utility.h:
-
-/home/red/development/makedoc/include/structure/WhyStruct.hpp:
-
-/usr/include/c++/16/bit:
 
 /usr/include/c++/16/x86_64-pc-linux-gnu/bits/ctype_base.h:
 
@@ -3120,8 +3112,6 @@ CMakeFiles/makedoc.dir/src/structure/DemoStruct.cpp.o:
 /usr/include/bits/timesize.h:
 
 /usr/include/c++/16/string:
-
-/usr/include/c++/16/bits/ios_base.h:
 
 /usr/include/bits/types/timer_t.h:
 
@@ -3189,7 +3179,11 @@ CMakeFiles/makedoc.dir/src/structure/HeaderStruct.cpp.o:
 
 /usr/include/bits/types/__fpos64_t.h:
 
-/usr/include/c++/16/bits/allocated_ptr.h:
+CMakeFiles/makedoc.dir/src/structure/InstallationStruct.cpp.o:
+
+/usr/include/linux/posix_types.h:
+
+/usr/include/bits/types/FILE.h:
 
 /usr/include/c++/16/bits/functional_hash.h:
 
@@ -3201,15 +3195,15 @@ CMakeFiles/makedoc.dir/src/structure/HeaderStruct.cpp.o:
 
 /usr/include/c++/16/bits/stdexcept_except.h:
 
-/usr/include/c++/16/bits/new_throw.h:
-
-/usr/include/c++/16/ext/atomicity.h:
-
 /usr/include/asm/types.h:
 
 /usr/include/alloca.h:
 
 /usr/include/c++/16/bits/hashtable.h:
+
+/usr/include/c++/16/bit:
+
+/home/red/development/makedoc/include/structure/WhyStruct.hpp:
 
 CMakeFiles/makedoc.dir/src/main.cpp.o:
 
@@ -3225,19 +3219,11 @@ CMakeFiles/makedoc.dir/src/main.cpp.o:
 
 /usr/include/c++/16/bits/algorithmfwd.h:
 
+/usr/include/bits/types.h:
+
 /usr/include/bits/timex.h:
 
 /usr/include/asm-generic/int-ll64.h:
-
-/usr/include/bits/uintn-identity.h:
-
-/usr/include/bits/typesizes.h:
-
-/usr/include/bits/cpu-set.h:
-
-/usr/include/bits/errno.h:
-
-/usr/include/c++/16/cstdlib:
 
 /usr/include/bits/types/mbstate_t.h:
 
@@ -3257,20 +3243,6 @@ CMakeFiles/makedoc.dir/src/main.cpp.o:
 
 /usr/include/features-time64.h:
 
-/usr/include/bits/time.h:
-
-/usr/include/asm/posix_types.h:
-
-/usr/include/c++/16/x86_64-pc-linux-gnu/bits/messages_members.h:
-
-/home/red/development/makedoc/include/structure/InstallationStruct.hpp:
-
-/usr/include/c++/16/bits/node_handle.h:
-
-/usr/include/bits/byteswap.h:
-
-/usr/include/c++/16/bits/requires_hosted.h:
-
 /usr/include/c++/16/bits/functexcept.h:
 
 /home/red/development/makedoc/include/structure/UsageStruct.hpp:
@@ -3286,6 +3258,38 @@ CMakeFiles/makedoc.dir/src/main.cpp.o:
 /usr/include/bits/types/clockid_t.h:
 
 /usr/include/bits/stdint-intn.h:
+
+/usr/include/c++/16/bits/ios_base.h:
+
+/home/red/development/makedoc/include/structure/TOBStruct.hpp:
+
+/usr/include/c++/16/bits/locale_classes.tcc:
+
+/home/red/development/makedoc/include/structure/InstallationStruct.hpp:
+
+/usr/include/c++/16/bits/node_handle.h:
+
+/usr/include/bits/byteswap.h:
+
+/usr/include/c++/16/bits/requires_hosted.h:
+
+/usr/include/bits/time.h:
+
+/usr/include/asm/posix_types.h:
+
+/usr/include/c++/16/x86_64-pc-linux-gnu/bits/messages_members.h:
+
+/usr/include/bits/uintn-identity.h:
+
+/usr/include/bits/typesizes.h:
+
+/usr/include/bits/cpu-set.h:
+
+/usr/include/bits/errno.h:
+
+/usr/include/c++/16/cstdlib:
+
+/usr/include/c++/16/bits/allocated_ptr.h:
 
 /usr/include/c++/16/filesystem:
 
@@ -3343,14 +3347,6 @@ CMakeFiles/makedoc.dir/src/structure/LicenseStruct.cpp.o:
 
 /usr/include/c++/16/ext/aligned_buffer.h:
 
-/usr/include/bits/types/__FILE.h:
-
-/home/red/development/makedoc/include/structure/DirectoryStruct.hpp:
-
-/usr/include/features.h:
-
-/usr/include/bits/sched.h:
-
 /usr/include/c++/16/bits/memoryfwd.h:
 
 /usr/include/c++/16/bits/stl_construct.h:
@@ -3373,11 +3369,23 @@ CMakeFiles/makedoc.dir/src/structure/LicenseStruct.cpp.o:
 
 /usr/include/c++/16/stdexcept:
 
-/usr/include/c++/16/bits/locale_classes.tcc:
-
 /usr/include/bits/stdlib-bsearch.h:
 
 /usr/include/c++/16/bits/fstream.tcc:
+
+/home/red/development/makedoc/include/structure/DirectoryStruct.hpp:
+
+/usr/include/features.h:
+
+/usr/include/bits/sched.h:
+
+/usr/include/bits/types/__FILE.h:
+
+/home/red/development/makedoc/src/structure/HeaderStruct.cpp:
+
+/usr/include/c++/16/bits/istream.tcc:
+
+/usr/include/c++/16/cerrno:
 
 /usr/include/bits/types/time_t.h:
 
@@ -3385,13 +3393,9 @@ CMakeFiles/makedoc.dir/src/structure/LicenseStruct.cpp.o:
 
 /usr/include/c++/16/bits/ostream.tcc:
 
-/usr/include/bits/types.h:
+/usr/include/c++/16/ext/atomicity.h:
 
-CMakeFiles/makedoc.dir/src/structure/InstallationStruct.cpp.o:
-
-/usr/include/linux/posix_types.h:
-
-/usr/include/bits/types/FILE.h:
+/usr/include/c++/16/bits/new_throw.h:
 
 CMakeFiles/makedoc.dir/src/structure/GameInfoStruct.cpp.o:
 
@@ -3622,5 +3626,3 @@ CMakeFiles/makedoc.dir/src/structure/ScreenshotStruct.cpp.o:
 /usr/include/c++/16/x86_64-pc-linux-gnu/bits/os_defines.h:
 
 /usr/include/errno.h:
-
-/usr/include/gnu/stubs-64.h:

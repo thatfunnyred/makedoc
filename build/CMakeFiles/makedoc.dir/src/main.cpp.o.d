@@ -170,6 +170,8 @@ CMakeFiles/makedoc.dir/src/main.cpp.o: \
  /usr/include/c++/16/bits/stl_vector.h \
  /usr/include/c++/16/bits/stl_bvector.h \
  /usr/include/c++/16/bits/vector.tcc \
+ /home/red/development/makedoc/include/structure/WhyStruct.hpp \
+ /home/red/development/makedoc/include/structure/TOBStruct.hpp \
  /home/red/development/makedoc/include/structure/DirectoryStruct.hpp \
  /usr/include/c++/16/algorithm /usr/include/c++/16/bits/stl_algo.h \
  /usr/include/c++/16/bits/algorithmfwd.h \
