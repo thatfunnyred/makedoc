@@ -52,7 +52,7 @@ class ProjectStruct
                 {Demo, "demo"},
                 {Screenshot, "screenshots"},
                 {Features, "features"},
-                {DirectoryTree, "directory-struct"},
+                {DirectoryTree, "directory-structure"},
                 {GameInfo, "game-info"},
                 {Usage, "usage"},
                 {Installation, "installation"},
