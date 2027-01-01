@@ -37,8 +37,42 @@ void WriteDoc(int projectType, bool includeGit, std::filesystem::path& directory
     exit(0);
 }
 
-int main()
+int main(int argc, char* args[])
 {
+    if(argc != 2)
+    {
+        std::cout << "Please enter the command like makedoc --(build|help|version)" << std::endl;
+        return 0;
+    }
+
+    std::string arg = args[1];
+
+    if(arg == "--help" || arg == "-h")
+    {
+        std::cout << 
+        "MAKEDOC - README Generator\n\n"
+        "Usage:\n"
+        "  makedoc [options]\n\n"
+        "Options:\n"
+        "  -h, --help       Show this help message\n"
+        "  -v, --version    Show version information\n"
+        "  --build          Build your README.md" << std::endl;
+
+        return 0;
+    }
+
+    if(arg == "--version" || arg == "-v")
+    {
+        std::cout << "MAKEDOC v1.0.0" << std::endl;
+        return 0;
+    }
+
+    if(arg != "--build" && arg != "-b")
+    {
+        std::cout << "Please enter the command like makedoc --(build|help|version)" << std::endl;
+        return 0;
+    }
+
     std::filesystem::path directory_path = "./";
     std::string projectType = "0";
     bool includeGit = true;

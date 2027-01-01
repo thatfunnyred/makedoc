@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/makedoc.dir/link.d"
+  "CMakeFiles/makedoc.dir/src/main.cpp.o"
+  "CMakeFiles/makedoc.dir/src/main.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/DemoStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/DemoStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/DirectoryStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/DirectoryStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/ExampleStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/ExampleStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/FeatureStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/FeatureStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/GameInfoStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/GameInfoStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/HeaderStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/HeaderStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/InstallationStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/InstallationStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/InstructionStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/InstructionStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/LicenseStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/LicenseStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/ProjectStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/ProjectStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/ScreenshotStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/ScreenshotStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/TOBStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/TOBStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/UsageStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/UsageStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/WhyStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/WhyStruct.cpp.o.d"
+  "CMakeFiles/makedoc.dir/src/structure/WorkflowStruct.cpp.o"
+  "CMakeFiles/makedoc.dir/src/structure/WorkflowStruct.cpp.o.d"
+  "makedoc"
+  "makedoc.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/makedoc.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -16,7 +16,20 @@ std::string LicenseStruct::GenerateLicense()
         if(licenseType.find("ApacheLicense") != std::string::npos)
         {
             licenseText = "This project is licensed under the **Apache License**. You are free to use, modify, and distribute this project under the terms and conditions of the `license`.";
+        }else if(licenseType.find("MITLicense") != std::string::npos)
+        {
+            licenseText = "This project is licensed under the **MIT License**. You are free to use, modify, and distribute this project under the terms and conditions of the `license`.";
+        }else if(licenseType.find("GNUAFFEROGENERALPUBLICLICENSE") != std::string::npos)
+        {
+            licenseText = "This project is licensed under the ***GNU AFFERO GENERAL PUBLIC LICENSE*. You are free to use, modify, and distribute this project under the terms and conditions of the `license`.";
+        }else if(licenseType.find("GNUGENERALPUBLICLICENSE") != std::string::npos)
+        {
+            licenseText = "This project is licensed under the ****. You are free to use, modify, and distribute this project under the terms and conditions of the `license`.";
+        }else if(licenseType.find("CreativeCommonsLegalCode") != std::string::npos)
+        {
+            licenseText = "This project is licensed under the **Creative Commons Legal Code**. You are free to use, modify, and distribute this project under the terms and conditions of the `license`.";
         }
+
     }
 
     std::string licenseStruct;

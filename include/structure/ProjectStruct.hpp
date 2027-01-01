@@ -60,7 +60,7 @@ class ProjectStruct
         {Header, TOB, Why, Demo, GameInfo, Screenshot, Installation, License},
         {Header, TOB, Why, Installation, Features, Usage, Examples, Workflow, License},
         {Header, TOB, Why, Instruction, Screenshot, License},
-        {Header, TOB, Why, License}
+        {Header, TOB, Why, Screenshot, Installation, Workflow, Usage, License}
         };
 
     public:

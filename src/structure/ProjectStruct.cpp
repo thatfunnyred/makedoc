@@ -69,6 +69,8 @@ std::string ProjectStruct::GenerateStruct(int projectType, bool includeGit, std:
                 {
                     projectStruct += "- [" + ProjectStruct::structTitles[structTree[j]] + "](" + ProjectStruct::structTitles[structTree[j]] + ") \n";
                 }
+
+                projectStruct += " \n";
                 break;
             default:
                 break;

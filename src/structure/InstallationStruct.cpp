@@ -12,11 +12,11 @@ std::string InstallationStruct::GenerateInstallation()
 
     installationStruct += "``` \ngit clone https://github.com/thatfunnyred/makedoc.git \ncd makedoc \n``` \n \n";
 
-    installationStruct += "1. <p style=\"color: #000000aa; margin-left: 4px;\">Build the project using Build.sh present in the root dir.</p>\n \n";
+    installationStruct += "2. <p style=\"color: #000000aa; margin-left: 4px;\">Build the project using Build.sh present in the root dir.</p>\n \n";
 
     installationStruct += "``` \n./build.sh \n``` \n \n";
 
-    installationStruct += "1. <p style=\"color: #000000aa; margin-left: 4px;\">Run the programme using the generated executable file in the test directory.</p>\n \n";
+    installationStruct += "3. <p style=\"color: #000000aa; margin-left: 4px;\">Run the programme using the generated executable file in the test directory.</p>\n \n";
 
     installationStruct += "``` \n./test/makedoc.exe \n``` \n \n";
 

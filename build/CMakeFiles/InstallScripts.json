@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/red/development/makedoc/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,7 @@
+/home/red/development/makedoc/build/CMakeFiles/makedoc.dir
+/home/red/development/makedoc/build/CMakeFiles/edit_cache.dir
+/home/red/development/makedoc/build/CMakeFiles/rebuild_cache.dir
+/home/red/development/makedoc/build/CMakeFiles/list_install_components.dir
+/home/red/development/makedoc/build/CMakeFiles/install.dir
+/home/red/development/makedoc/build/CMakeFiles/install/local.dir
+/home/red/development/makedoc/build/CMakeFiles/install/strip.dir

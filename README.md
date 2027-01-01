@@ -21,6 +21,17 @@ I built this CLI because I was tired of writing the entire structure of my readm
 > **MAKEDOC** is a light weight program made to create `clean` and `attractive` documentation for your projects in seconds.
  
 Overall this program is written in *C++*, it is quick and light weight. It can create documentation for a variety of project types. It was created to solve the problem of writing **README.md** from the scratch up every time, even the project tree. It doesn't write the documentation for the project, but gives it a structure, the overall experience of writing the **README.md** is still preserved. It was made to only make the process of creating documentation faster, and not to automate the entire task.
+
+## TABLE OF CONTENT 
+
+_Jump to what you want to **know** about._ 
+ 
+- [screenshots](screenshots) 
+- [features](features) 
+- [directory-struct](directory-struct) 
+- [installation](installation) 
+- [usage](usage) 
+- [license](license) 
  
 ## Screenshot 
 _Screenshots of some cool `README.md` sections made with **MAKEDOC**._ 
@@ -104,16 +115,39 @@ git clone https://github.com/thatfunnyred/makedoc.git
 cd makedoc 
 ``` 
  
-1. <p style="color: #000000aa; margin-left: 4px;">Build the project using <strong>Build.sh</strong> present in the root dir.</p>
+2. <p style="color: #000000aa; margin-left: 4px;">Build the project using <strong>Build.sh</strong> present in the root dir.</p>
  
 ``` 
-./build.sh 
+cmake -S . -B build
+cmake --build build --config Release
 ``` 
- 
-1. <p style="color: #000000aa; margin-left: 4px;">Run the program using the generated executable file in the test directory.</p>
- 
+
+3. <p style="color: #000000aa; margin-left: 4px;">Run the installer for your respective system.</p>
+
+```
+cd installer
+```
+
+**LINUX:**
+
+```
+chmod +x install.sh
+./makedoc-installer-linux.sh
+```
+
+
+**WINDOWS:**
+
+```
+./makedoc-installer-win.ps1
+```
+
+
+
+4. <p style="color: #000000aa; margin-left: 4px;">Run the program using the global command.</p>
+
 ``` 
-./test/makedoc.exe 
+makedoc --help, --version, --build
 ``` 
  
 ## Usage 
