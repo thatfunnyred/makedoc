@@ -73,7 +73,7 @@ int main(int argc, char* args[])
         return 0;
     }
 
-    std::filesystem::path directory_path = "./";
+    std::filesystem::path directory_path = std::filesystem::current_path();
     std::string projectType = "0";
     bool includeGit = true;
     std::string input;
