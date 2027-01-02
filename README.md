@@ -131,7 +131,7 @@ cd installer
 **LINUX:**
 
 ```
-chmod +x install.sh
+chmod +x makedoc-installer-linux.sh
 ./makedoc-installer-linux.sh
 ```
 
